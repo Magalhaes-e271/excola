@@ -3,6 +3,5 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/api/api-login" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/mob/AppLogin" vcs="Git" />
   </component>
 </project>
